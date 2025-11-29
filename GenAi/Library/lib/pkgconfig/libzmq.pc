@@ -1,0 +1,12 @@
+prefix=b:/GenAi/GenAi/Library
+exec_prefix=b:/GenAi/GenAi/Library
+libdir=b:/GenAi/GenAi/Library/lib
+includedir=b:/GenAi/GenAi/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 

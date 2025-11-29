@@ -1,0 +1,31 @@
+{
+  "name": "python_abi",
+  "version": "3.12",
+  "build": "2_cp312",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "python_abi-3.12-2_cp312.conda",
+  "md5": "c93a5f9118ea6618b5a8a6fe5e3f2e6c",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/python_abi-3.12-2_cp312.conda",
+  "sha256": "bb63083c146d9d46a3f0fa96050b1b190a3f8af713d6e5da0acc46e86aad4477",
+  "depends": [],
+  "constrains": [
+    "python 3.12.* ^(?!.*_graalpy$)(?!.*_pypy$).*$"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1764021099000,
+  "size": 5994,
+  "requested_spec": "None",
+  "package_tarball_full_path": "A:\\Downloads\\download\\conda\\pkgs\\python_abi-3.12-2_cp312.conda",
+  "extracted_package_dir": "A:\\Downloads\\download\\conda\\pkgs\\python_abi-3.12-2_cp312",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "A:\\Downloads\\download\\conda\\pkgs\\python_abi-3.12-2_cp312",
+    "type": 1
+  }
+}
